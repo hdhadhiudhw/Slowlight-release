@@ -4,7 +4,7 @@
 
 本地运行 · 长期记忆 · 工具调用 · 数据在你手里
 
-Windows 免安装包（当前版本 **v0.1.8.7 · 首个公开版**）：见 [Releases](../../releases/latest)
+Windows 免安装包（当前版本 **v0.1.8.8**）：见 [Releases](../../releases/latest)
 
 ---
 
