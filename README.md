@@ -4,7 +4,10 @@
 
 本地运行 · 长期记忆 · 工具调用 · 数据在你手里
 
-Windows 免安装包（当前版本 **v0.2.6**）：见 [Releases](../../releases/latest)
+Windows 免安装包（当前版本 **v0.2.7**）：[去 Releases 下载](../../releases/latest)
+
+> 下载：打开 Release 页 → 展开 **Assets** → 下载 `Slowlight-win64.zip`（约 10 MB）。
+> 不要点仓库右上角 **Code → Download ZIP**；那只有文档，没有程序。解压后双击 `Slowlight.exe`。
 
 ---
 
